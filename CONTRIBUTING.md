@@ -5,7 +5,7 @@ Thank you for your interest in contributing! This guide will help you get starte
 ## Development Setup
 
 ```bash
-git clone https://github.com/callchain/callchain.git
+git clone https://github.com/X-PG13/callchain.git
 cd callchain
 pip install -e ".[dev]"
 pytest  # verify everything works
