@@ -64,13 +64,13 @@ dev = [
 callchain = "callchain.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/callchain/callchain"
-Repository = "https://github.com/callchain/callchain"
-Documentation = "https://github.com/callchain/callchain#readme"
-Issues = "https://github.com/callchain/callchain/issues"
-Support = "https://github.com/callchain/callchain/discussions"
-Security = "https://github.com/callchain/callchain/security/policy"
-Changelog = "https://github.com/callchain/callchain/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/X-PG13/callchain"
+Repository = "https://github.com/X-PG13/callchain"
+Documentation = "https://github.com/X-PG13/callchain#readme"
+Issues = "https://github.com/X-PG13/callchain/issues"
+Support = "https://github.com/X-PG13/callchain/discussions"
+Security = "https://github.com/X-PG13/callchain/security/policy"
+Changelog = "https://github.com/X-PG13/callchain/blob/main/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/callchain"]

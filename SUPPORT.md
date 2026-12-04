@@ -6,7 +6,7 @@ Use the right channel so maintainers can respond efficiently.
 
 For setup help, output interpretation, integration questions, or general discussion, use GitHub Discussions:
 
-- https://github.com/callchain/callchain/discussions
+- https://github.com/X-PG13/callchain/discussions
 
 ## Bug Reports
 
