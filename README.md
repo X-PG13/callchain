@@ -27,17 +27,17 @@
 
 ## Installation
 
-```bash
-pip install -e ".[dev]"
-```
-
-Or install from the repository:
+Install from this GitHub repository (Python 3.10+):
 
 ```bash
-git clone https://github.com/callchain/callchain.git
+git clone https://github.com/X-PG13/callchain.git
 cd callchain
-pip install -e ".[dev]"
+python -m pip install .
 ```
+
+For local development, use `python -m pip install -e ".[dev]"` instead of the last command.
+
+Do not use `pip install callchain` to install this project: the name on public PyPI belongs to a different project.
 
 ## Quick Start
 
@@ -63,7 +63,7 @@ make published-smoke PACKAGE_SPEC=callchain==<version> \
   ARGS='--index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/'
 ```
 
-Use this after a TestPyPI rehearsal or a real release to validate the package as an external user would install it.
+Maintainers only: use this after a TestPyPI rehearsal or after verifying a release on the intended registry. It is not an end-user installation command.
 
 ### Task-oriented quickstart
 

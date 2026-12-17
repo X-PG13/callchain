@@ -315,8 +315,8 @@ def test_community_files_and_typed_package_metadata_exist():
     release_date_match = re.search(rf"^## \[{re.escape(version)}\] - (\d{{4}}-\d{{2}}-\d{{2}})$", changelog, re.MULTILINE)
 
     assert '"Typing :: Typed"' in pyproject
-    assert 'Support = "https://github.com/callchain/callchain/discussions"' in pyproject
-    assert 'Security = "https://github.com/callchain/callchain/security/policy"' in pyproject
+    assert 'Support = "https://github.com/X-PG13/callchain/discussions"' in pyproject
+    assert 'Security = "https://github.com/X-PG13/callchain/security/policy"' in pyproject
     assert "[tool.hatch.build.targets.sdist]" in pyproject
     assert '"/legacy"' in pyproject
     assert release_date_match is not None
